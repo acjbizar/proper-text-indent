@@ -9,3 +9,7 @@ Usage
 ```html
 <link rel="stylesheet" href="https://mimesia.net/style/proper-text-indent.min.css">
 ```
+
+## License
+
+The stylesheet source, generated CSS, and build tooling are licensed under the [MIT License](LICENSE), as already declared in `package.json`.
